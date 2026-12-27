@@ -23,7 +23,7 @@ To uninstall Pi-Apps you can use the built in uninstall script
 - <img src="/img/other-icons/ubuntu-icon.svg" height="14"> [**Ubuntu**](https://ubuntu.com/download/raspberry-pi) (Jammy/Noble): <span style="color:var(--success-dark);">fully supported</span>
 #### Nintendo Switch <img src=/img/other-icons/switch-icon.svg height="14">
 - <img src=/img/other-icons/switchroot-icon.png height="14"> [**Switchroot L4T Ubuntu Noble (24.04)**](https://wiki.switchroot.org/wiki/linux/l4t-ubuntu-noble-installation-guide): <span style="color:var(--success-dark);">fully supported</span>
-- <img src=/img/other-icons/switchroot-icon.png height="14"> [**Switchroot L4T Ubuntu Jammy (22.04)**](https://wiki.switchroot.org/wiki/linux/l4t-ubuntu-jammy-installation-guide): <span style="color:var(--success-dark);">fully supported</span>
+- <img src=/img/other-icons/switchroot-icon.png height="14"> [**Switchroot L4T Ubuntu Jammy (22.04)**](https://wiki.switchroot.org/wiki/linux/l4t-ubuntu-jammy-installation-guide): <span style="color:var(--success-red);">not supported</span>
 #### Nvidia Jetson <img src=/img/other-icons/nvidia-icon.svg height="14">
 - <img src=/img/other-icons/nvidia-icon.svg height="14"> [**Nvidia Jetpack 7**](https://developer.nvidia.com/embedded/jetpack) (Ubuntu Noble): <span style="color:var(--success-dark);">fully supported</span>
 - <img src=/img/other-icons/nvidia-icon.svg height="14"> [**Nvidia Jetpack 6**](https://developer.nvidia.com/embedded/jetpack-sdk-621) (Ubuntu Jammy): <span style="color:var(--success-dark);">fully supported</span>
